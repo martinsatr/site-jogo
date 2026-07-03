@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #080c14;
+  color: #ffffff;
+  font-family: 'Inter', Arial, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  background-color: rgba(13, 20, 36, 0.9);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-content {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 32px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.logo-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logo-highlight {
+  color: #5b52f9;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  font-size: 15px;
+  color: #9aa4b3;
+}
+
+.nav a:hover {
+  color: #ffffff;
+}
+
+.btn-login {
+  background-color: #5b52f9;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  justify-self: end;
+}
+
+.btn-login:hover {
+  background-color: #4038d4;
+}
+
+.btn-comprar {
+  background-color: #5b52f9;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+}
+
+.btn-comprar:hover {
+  background-color: #4038d4;
+}
+
+.btn-secundario {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 80px;
+  padding: 28px 0;
+  text-align: center;
+  color: #9aa4b3;
+  font-size: 14px;
+}
+
+.pagina-quem-somos {
+  padding: 48px 24px 24px;
+}
+
+.titulo-pagina {
+  text-align: center;
+  font-size: 26px;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+.titulo-secao {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.grid-duas-colunas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.bloco-texto h2 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.bloco-texto p {
+  color: #9aa4b3;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.grid-metricas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  background-color: #0d1424;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.metrica {
+  display: grid;
+  gap: 4px;
+}
+
+.metrica-numero {
+  font-size: 28px;
+  font-weight: 700;
+  color: #5b52f9;
+}
+
+.metrica-label {
+  color: #9aa4b3;
+  font-size: 13px;
+}
+
+.grid-valores {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 48px;
+}
+
+.card-valor {
+  background-color: #0d1424;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.valor-icone {
+  font-size: 22px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.card-valor h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.card-valor p {
+  color: #9aa4b3;
+  font-size: 13px;
+}
+
+.grid-equipe {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card-membro {
+  background-color: #0d1424;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #5b52f9;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 20px;
+  margin: 0 auto 12px;
+}
+
+.card-membro h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.cargo {
+  color: #5b52f9;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.descricao-membro {
+  color: #9aa4b3;
+  font-size: 13px;
+}

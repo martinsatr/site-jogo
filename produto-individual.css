@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #080c14;
+  color: #ffffff;
+  font-family: 'Inter', Arial, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  background-color: rgba(13, 20, 36, 0.9);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-content {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 32px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.logo-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logo-highlight {
+  color: #5b52f9;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  font-size: 15px;
+  color: #9aa4b3;
+}
+
+.nav a:hover {
+  color: #ffffff;
+}
+
+.btn-login {
+  background-color: #5b52f9;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  justify-self: end;
+}
+
+.btn-login:hover {
+  background-color: #4038d4;
+}
+
+.btn-comprar {
+  background-color: #5b52f9;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+}
+
+.btn-comprar:hover {
+  background-color: #4038d4;
+}
+
+.btn-secundario {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 80px;
+  padding: 28px 0;
+  text-align: center;
+  color: #9aa4b3;
+  font-size: 14px;
+}
+
+.banner-produto {
+  padding: 48px 0;
+  background-image: linear-gradient(90deg, #080c14 20%, rgba(8, 12, 20, 0.5) 100%), url("img/ghost-tsushima-banner-bg.png");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.banner-produto-grid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.capa-produto {
+  border-radius: 12px;
+  width: 100%;
+}
+
+.info-produto h1 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.meta-produto {
+  display: flex;
+  gap: 16px;
+  color: #9aa4b3;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.stars {
+  color: #ffb020;
+}
+
+.descricao-compra {
+  margin-bottom: 20px;
+}
+
+.descricao-titulo {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.lista-descricao {
+  display: grid;
+  gap: 4px;
+}
+
+.lista-descricao li {
+  color: #9aa4b3;
+  font-size: 14px;
+  padding-left: 14px;
+  position: relative;
+}
+
+.lista-descricao li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #5b52f9;
+}
+
+.preco-area {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.preco-antigo {
+  color: #9aa4b3;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+.preco-novo {
+  color: #ffb020;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.desconto {
+  background-color: rgba(255, 176, 32, 0.15);
+  color: #ffb020;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
